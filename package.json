@@ -1,0 +1,21 @@
+{
+  "name": "gov-tax-data-pipeline",
+  "version": "1.0.0",
+  "description": "NY sales tax jurisdiction pipeline and REST API (JavaScript port of the Python pipeline)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "initdb": "node src/initdb.js",
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "db:test": "node src/db.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mongodb": "^6.9.0"
+  }
+}
