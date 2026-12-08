@@ -1,6 +1,6 @@
 /**
- * Load jurisdiction rows from the extracted CSV into MongoDB.
- * (JS port of pipeline/load_mongo.py)
+ * Load the extracted datasets into MongoDB: jurisdiction rows from the
+ * Publication 718 CSV, and beverage rules from data/beverage_rules.json.
  *
  * Idempotent: each jurisdiction's reporting code is its _id, so re-running
  * updates documents in place instead of creating duplicates.

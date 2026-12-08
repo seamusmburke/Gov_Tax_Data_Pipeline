@@ -1,5 +1,5 @@
 /**
- * MongoDB connection helper. (JS port of pipeline/db.py)
+ * MongoDB connection helper.
  *
  * Reads MONGODB_URI and MONGODB_DB from .env (never commit .env).
  * Run `npm run db:test` to test your connection.
@@ -46,7 +46,7 @@ export async function ensureIndexes(db = getDb()) {
   await bev.createIndex({ taxable: 1 });
 }
 
-// Connection test when run directly (equivalent of `python -m pipeline.db`)
+// Connection test when run directly (`npm run db:test`)
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const db = getDb();
   await db.command({ ping: 1 });

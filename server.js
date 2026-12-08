@@ -5,10 +5,6 @@
  * Usage:
  *     npm run initdb   # load Pub 718 rates + TB-ST-65 rules into MongoDB
  *     npm run dev      # start with auto-reload
- *
- * Verify the MCP endpoint with MCP Inspector:
- *     npx @modelcontextprotocol/inspector
- *     -> transport "Streamable HTTP", URL http://localhost:3000/mcp
  */
 import "dotenv/config";
 import { NodeStreamableHTTPServerTransport } from "@modelcontextprotocol/node";

@@ -92,10 +92,9 @@ export function createMcpServer() {
       }),
     },
     async ({ product, jurisdiction, price }) => {
-      const started = Date.now();
       const result = await taxService.lookupProductTax({ product, jurisdiction, price });
       if (result.error) return err(result.error);
-      return ok({ ...result, latency_ms: Date.now() - started });
+      return ok(result);
     }
   );
 

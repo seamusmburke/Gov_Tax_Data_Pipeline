@@ -1,9 +1,7 @@
 /**
- * Rate-string parsing. (JS port of parse_rate in extract_pdf.py)
- *
- * The PDF table extraction itself stays in Python (pdfplumber has no JS
- * equivalent); this module ports the cleaning logic so the loader can
- * handle raw rate strings like "8⅜", "8 3/8", or "8.875%".
+ * Rate-string parsing for values extracted from the Publication 718 table.
+ * Handles the raw forms that appear in the PDF: unicode fractions ("8⅜"),
+ * plain fractions ("8 3/8"), and percent signs ("8.875%").
  */
 
 // Map Unicode fraction characters to their decimal values
