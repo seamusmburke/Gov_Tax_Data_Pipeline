@@ -46,36 +46,67 @@ def parse_rate(rate_str):
 
 def extract_and_clean_pdf(pdf_path, output_csv):
     records = []
+    nyc_aliases = []
 
     with pdfplumber.open(pdf_path) as pdf:
-        first_page = pdf.pages[0]
-        table = first_page.extract_table()
-
-        for row in table:
-            if not row:
+        for page in pdf.pages:
+            table = page.extract_table()
+            if not table:
                 continue
 
-            # Slice the 9-column row into three 3-column chunks: (0:3), (3:6), (6:9)
-            for i in range(0, len(row), 3):
-                chunk = row[i : i + 3]
-                if len(chunk) < 3:
-                    continue
+            # Read each of the three 3-column sections (0:3, 3:6, 6:9) top to bottom
+            for col in (0, 3, 6):
+                pending_cities = []
 
-                jurisdiction, raw_rate, code = chunk
+                for row in table:
+                    if not row or len(row) < col + 3:
+                        continue
 
-                # Skip empty cells and repeated header rows
-                if not jurisdiction or "Jurisdiction" in jurisdiction:
-                    continue
+                    jurisdiction, raw_rate, code = row[col : col + 3]
 
-                rate = parse_rate(raw_rate)
-                if rate is None:
-                    continue
+                    if jurisdiction:
+                        lines = [
+                            " ".join(line.replace("*", "").split())
+                            for line in jurisdiction.splitlines()
+                            if line.strip()
+                        ]
+                        if not lines or "County or" in lines[0] or "Jurisdiction" in lines[0]:
+                            continue
 
-                records.append({
-                    "jurisdiction": " ".join(jurisdiction.split()),
-                    "tax_rate": rate,
-                    "reporting_code": code.strip() if code else "",
-                })
+                        if "see New York City" in lines[0]:
+                            nyc_aliases.append(lines[0].split(" – see New York City")[0].strip())
+                            continue
+
+                        name = lines[0]
+                        if len(lines) > 1:
+                            pending_cities = lines[1:]
+                            if name.endswith("except"):
+                                name = f"{name} {', '.join(pending_cities)}"
+                    elif pending_cities:
+                        # Merged city rows appear below the county with an empty name cell
+                        name = pending_cities.pop(0)
+                    else:
+                        continue
+
+                    rate = parse_rate(raw_rate)
+                    if rate is None:
+                        continue
+
+                    records.append({
+                        "jurisdiction": name,
+                        "tax_rate": rate,
+                        "reporting_code": code.strip() if code else "",
+                    })
+
+    # Copy New York City's rate and reporting code to the borough alias rows
+    nyc = next((r for r in records if r["jurisdiction"] == "New York City"), None)
+    if nyc:
+        for alias in nyc_aliases:
+            records.append({
+                "jurisdiction": alias,
+                "tax_rate": nyc["tax_rate"],
+                "reporting_code": nyc["reporting_code"],
+            })
 
     df = pd.DataFrame(records)
     df.to_csv(output_csv, index=False)

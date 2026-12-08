@@ -1,0 +1,767 @@
+[
+  {
+    "jurisdiction": "New York State only",
+    "jurisdiction_normalized": "new york state only",
+    "state": "NY",
+    "tax_rate_percent": 4.0,
+    "tax_rate_decimal": 0.04,
+    "reporting_code": "0021",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Albany",
+    "jurisdiction_normalized": "albany",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0181",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Allegany",
+    "jurisdiction_normalized": "allegany",
+    "state": "NY",
+    "tax_rate_percent": 8.5,
+    "tax_rate_decimal": 0.085,
+    "reporting_code": "0221",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Broome",
+    "jurisdiction_normalized": "broome",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0321",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Cattaraugus \u2013 except Olean (city), Salamanca (city)",
+    "jurisdiction_normalized": "cattaraugus \u2013 except olean (city), salamanca (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0481",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Olean (city)",
+    "jurisdiction_normalized": "olean (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0441",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Salamanca (city)",
+    "jurisdiction_normalized": "salamanca (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0431",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Cayuga \u2013 except Auburn (city)",
+    "jurisdiction_normalized": "cayuga \u2013 except auburn (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0511",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Auburn (city)",
+    "jurisdiction_normalized": "auburn (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0561",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Chautauqua",
+    "jurisdiction_normalized": "chautauqua",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0651",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Chemung",
+    "jurisdiction_normalized": "chemung",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0711",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Chenango \u2013 except Norwich (city)",
+    "jurisdiction_normalized": "chenango \u2013 except norwich (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0861",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Norwich (city)",
+    "jurisdiction_normalized": "norwich (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0831",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Clinton",
+    "jurisdiction_normalized": "clinton",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "0921",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Columbia",
+    "jurisdiction_normalized": "columbia",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1021",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Cortland",
+    "jurisdiction_normalized": "cortland",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1131",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Delaware",
+    "jurisdiction_normalized": "delaware",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1221",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Dutchess",
+    "jurisdiction_normalized": "dutchess",
+    "state": "NY",
+    "tax_rate_percent": 8.125,
+    "tax_rate_decimal": 0.08125,
+    "reporting_code": "1311",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Erie",
+    "jurisdiction_normalized": "erie",
+    "state": "NY",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "1451",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Essex",
+    "jurisdiction_normalized": "essex",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1521",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Franklin",
+    "jurisdiction_normalized": "franklin",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1621",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Fulton \u2013 except Gloversville (city), Johnstown (city)",
+    "jurisdiction_normalized": "fulton \u2013 except gloversville (city), johnstown (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1791",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Gloversville (city)",
+    "jurisdiction_normalized": "gloversville (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1741",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Johnstown (city)",
+    "jurisdiction_normalized": "johnstown (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1751",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Genesee",
+    "jurisdiction_normalized": "genesee",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1811",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Greene",
+    "jurisdiction_normalized": "greene",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "1911",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Hamilton",
+    "jurisdiction_normalized": "hamilton",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2011",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Herkimer",
+    "jurisdiction_normalized": "herkimer",
+    "state": "NY",
+    "tax_rate_percent": 8.25,
+    "tax_rate_decimal": 0.0825,
+    "reporting_code": "2121",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Jefferson",
+    "jurisdiction_normalized": "jefferson",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2221",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Lewis",
+    "jurisdiction_normalized": "lewis",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2321",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Livingston",
+    "jurisdiction_normalized": "livingston",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2411",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Madison \u2013 except Oneida (city)",
+    "jurisdiction_normalized": "madison \u2013 except oneida (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2511",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Oneida (city)",
+    "jurisdiction_normalized": "oneida (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2541",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Monroe",
+    "jurisdiction_normalized": "monroe",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2611",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Montgomery",
+    "jurisdiction_normalized": "montgomery",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2781",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Nassau",
+    "jurisdiction_normalized": "nassau",
+    "state": "NY",
+    "tax_rate_percent": 8.625,
+    "tax_rate_decimal": 0.08625,
+    "reporting_code": "2811",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "New York City",
+    "jurisdiction_normalized": "new york city",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Niagara",
+    "jurisdiction_normalized": "niagara",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "2911",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Oneida \u2013 except Rome (city), Utica (city)",
+    "jurisdiction_normalized": "oneida \u2013 except rome (city), utica (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "3010",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Rome (city)",
+    "jurisdiction_normalized": "rome (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "3015",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Utica (city)",
+    "jurisdiction_normalized": "utica (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "3018",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Onondaga",
+    "jurisdiction_normalized": "onondaga",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3121",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Ontario",
+    "jurisdiction_normalized": "ontario",
+    "state": "NY",
+    "tax_rate_percent": 7.5,
+    "tax_rate_decimal": 0.075,
+    "reporting_code": "3211",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Orange",
+    "jurisdiction_normalized": "orange",
+    "state": "NY",
+    "tax_rate_percent": 8.125,
+    "tax_rate_decimal": 0.08125,
+    "reporting_code": "3321",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Orleans",
+    "jurisdiction_normalized": "orleans",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3481",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Oswego \u2013 except Oswego (city)",
+    "jurisdiction_normalized": "oswego \u2013 except oswego (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3501",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Oswego (city)",
+    "jurisdiction_normalized": "oswego (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3561",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Otsego",
+    "jurisdiction_normalized": "otsego",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3621",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Putnam",
+    "jurisdiction_normalized": "putnam",
+    "state": "NY",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "3731",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Rensselaer",
+    "jurisdiction_normalized": "rensselaer",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "3881",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Rockland",
+    "jurisdiction_normalized": "rockland",
+    "state": "NY",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "3921",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "St. Lawrence \u2013 except Ogdensburg (city)",
+    "jurisdiction_normalized": "st. lawrence \u2013 except ogdensburg (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4091",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Ogdensburg (city)",
+    "jurisdiction_normalized": "ogdensburg (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4012",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Saratoga \u2013 except Saratoga Springs (city)",
+    "jurisdiction_normalized": "saratoga \u2013 except saratoga springs (city)",
+    "state": "NY",
+    "tax_rate_percent": 7.0,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "4111",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Saratoga Springs (city)",
+    "jurisdiction_normalized": "saratoga springs (city)",
+    "state": "NY",
+    "tax_rate_percent": 7.0,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "4131",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Schenectady",
+    "jurisdiction_normalized": "schenectady",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4241",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Schoharie",
+    "jurisdiction_normalized": "schoharie",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4321",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Schuyler",
+    "jurisdiction_normalized": "schuyler",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4411",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Seneca",
+    "jurisdiction_normalized": "seneca",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4511",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Steuben",
+    "jurisdiction_normalized": "steuben",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4691",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Suffolk",
+    "jurisdiction_normalized": "suffolk",
+    "state": "NY",
+    "tax_rate_percent": 8.75,
+    "tax_rate_decimal": 0.0875,
+    "reporting_code": "4711",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Sullivan",
+    "jurisdiction_normalized": "sullivan",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4821",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Tioga",
+    "jurisdiction_normalized": "tioga",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "4921",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Tompkins \u2013 except Ithaca (city)",
+    "jurisdiction_normalized": "tompkins \u2013 except ithaca (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Ithaca (city)",
+    "jurisdiction_normalized": "ithaca (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5021",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Ulster",
+    "jurisdiction_normalized": "ulster",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5111",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Warren \u2013 except Glens Falls (city)",
+    "jurisdiction_normalized": "warren \u2013 except glens falls (city)",
+    "state": "NY",
+    "tax_rate_percent": 7.0,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "5281",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Glens Falls (city)",
+    "jurisdiction_normalized": "glens falls (city)",
+    "state": "NY",
+    "tax_rate_percent": 7.0,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "5211",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Washington",
+    "jurisdiction_normalized": "washington",
+    "state": "NY",
+    "tax_rate_percent": 7.0,
+    "tax_rate_decimal": 0.07,
+    "reporting_code": "5311",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Wayne",
+    "jurisdiction_normalized": "wayne",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5421",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Westchester \u2013 except Mount Vernon (city), New Rochelle (city), White Plains (city), Yonkers (city)",
+    "jurisdiction_normalized": "westchester \u2013 except mount vernon (city), new rochelle (city), white plains (city), yonkers (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "5581",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Mount Vernon (city)",
+    "jurisdiction_normalized": "mount vernon (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "5521",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "New Rochelle (city)",
+    "jurisdiction_normalized": "new rochelle (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "6861",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "White Plains (city)",
+    "jurisdiction_normalized": "white plains (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.375,
+    "tax_rate_decimal": 0.08375,
+    "reporting_code": "6513",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Yonkers (city)",
+    "jurisdiction_normalized": "yonkers (city)",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "6511",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Wyoming",
+    "jurisdiction_normalized": "wyoming",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5621",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Yates",
+    "jurisdiction_normalized": "yates",
+    "state": "NY",
+    "tax_rate_percent": 8.0,
+    "tax_rate_decimal": 0.08,
+    "reporting_code": "5721",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Bronx",
+    "jurisdiction_normalized": "bronx",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Brooklyn",
+    "jurisdiction_normalized": "brooklyn",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Kings (Brooklyn)",
+    "jurisdiction_normalized": "kings (brooklyn)",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Manhattan",
+    "jurisdiction_normalized": "manhattan",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "New York (Manhattan)",
+    "jurisdiction_normalized": "new york (manhattan)",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Queens",
+    "jurisdiction_normalized": "queens",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Richmond (Staten Island)",
+    "jurisdiction_normalized": "richmond (staten island)",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  },
+  {
+    "jurisdiction": "Staten Island",
+    "jurisdiction_normalized": "staten island",
+    "state": "NY",
+    "tax_rate_percent": 8.875,
+    "tax_rate_decimal": 0.08875,
+    "reporting_code": "8081",
+    "source": "NY Pub 718"
+  }
+]

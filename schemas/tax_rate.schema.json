@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NYJurisdictionTaxRate",
+  "type": "object",
+  "required": ["jurisdiction", "jurisdiction_normalized", "state", "tax_rate_percent", "tax_rate_decimal", "reporting_code"],
+  "properties": {
+    "jurisdiction": { "type": "string", "description": "Official county, city, or borough name from NY Pub 718" },
+    "jurisdiction_normalized": { "type": "string", "description": "Lowercase name for fast indexed lookups" },
+    "state": { "type": "string", "const": "NY" },
+    "tax_rate_percent": { "type": "number", "description": "Combined sales tax rate as a percentage (e.g., 8.875)" },
+    "tax_rate_decimal": { "type": "number", "description": "Combined sales tax rate as a decimal (e.g., 0.08875)" },
+    "reporting_code": { "type": "string", "description": "NY reporting code from Pub 718" },
+    "source": { "type": "string" }
+  }
+}

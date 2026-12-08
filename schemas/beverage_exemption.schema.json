@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NYBeverageExemptionRule",
+  "type": "object",
+  "required": ["product_category", "display_name", "taxable", "tax_exempt", "rule_details"],
+  "properties": {
+    "product_category": { "type": "string", "description": "Normalized lowercase category name" },
+    "display_name": { "type": "string", "description": "Human-readable beverage category" },
+    "taxable": { "type": "boolean" },
+    "tax_exempt": { "type": "boolean" },
+    "rule_details": { "type": "string", "description": "Full rule text from NY Tax Bulletin ST-65" },
+    "keywords": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Searchable terms for matching user queries"
+    },
+    "source_url": { "type": "string", "format": "uri" }
+  }
+}
