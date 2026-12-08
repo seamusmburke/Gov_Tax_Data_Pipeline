@@ -1,0 +1,60 @@
+jurisdiction,tax_rate,reporting_code
+New York State only,4.0,0021
+Herkimer,8.25,2121
+St. Lawrence – except Ogdensburg (city),8.0,4091
+Albany,8.0,0181
+Jefferson,8.0,2221
+Allegany,8.5,0221
+Saratoga – except Saratoga Springs (city),7.0,4111
+Lewis,8.0,2321
+Livingston,8.0,2411
+Schenectady,8.0,4241
+Broome,8.0,0321
+Madison – except Oneida (city),8.0,2511
+Schoharie,8.0,4321
+Cattaraugus – except Olean (city) Salamanca (city),8.0,0481
+Schuyler,8.0,4411
+Seneca,8.0,4511
+Monroe,8.0,2611
+Cayuga – except Auburn (city),8.0,0511
+Montgomery,8.0,2781
+Steuben,8.0,4691
+*Nassau,8.625,2811
+*Suffolk,8.75,4711
+Chautauqua,8.0,0651
+Sullivan,8.0,4821
+Chemung,8.0,0711
+*New York City,8.875,8081
+Tioga,8.0,4921
+Chenango – except Norwich (city),8.0,0861
+Niagara,8.0,2911
+Tompkins – except Ithaca (city),8.0,5081
+Oneida – except Rome (city) Utica (city),8.75,3010
+Clinton,8.0,0921
+Ulster,8.0,5111
+Columbia,8.0,1021
+Warren – except Glens Falls (city),7.0,5281
+Cortland,8.0,1131
+Onondaga,8.0,3121
+Delaware,8.0,1221
+Ontario,7.5,3211
+Washington,7.0,5311
+*Dutchess,8.125,1311
+*Orange,8.125,3321
+Wayne,8.0,5421
+Erie,8.75,1451
+Orleans,8.0,3481
+*Westchester – except *Mount Vernon (city) *New Rochelle (city) *White Plains (city) *Yonkers (city),8.375,5581
+Essex,8.0,1521
+Oswego – except Oswego (city),8.0,3501
+Franklin,8.0,1621
+Fulton – except Gloversville (city) Johnstown (city),8.0,1791
+Otsego,8.0,3621
+*Putnam,8.375,3731
+Wyoming,8.0,5621
+Genesee,8.0,1811
+Rensselaer,8.0,3881
+Yates,8.0,5721
+Greene,8.0,1911
+Hamilton,8.0,2011
+*Rockland,8.375,3921
