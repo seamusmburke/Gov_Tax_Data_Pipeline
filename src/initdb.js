@@ -11,7 +11,7 @@
  */
 import { readFile } from "node:fs/promises";
 
-import { COLLECTION, ensureIndexes, getClient, getDb } from "./db.js";
+import { BEVERAGE_COLLECTION, COLLECTION, ensureIndexes, getClient, getDb } from "./db.js";
 import { parseRate } from "./parseRate.js";
 
 const STATE_RATE = 4.0;
@@ -108,7 +108,7 @@ export async function buildDocuments(csvPath) {
   return docs;
 }
 
-async function load(docs) {
+async function load(collection, docs) {
   const db = getDb();
   const now = new Date();
   const ops = docs.map(({ _id, ...fields }) => ({
@@ -121,11 +121,10 @@ async function load(docs) {
       upsert: true,
     },
   }));
-  const result = await db.collection(COLLECTION).bulkWrite(ops, { ordered: false });
-  await ensureIndexes(db);
-  const total = await db.collection(COLLECTION).countDocuments({});
+  const result = await db.collection(collection).bulkWrite(ops, { ordered: false });
+  const total = await db.collection(collection).countDocuments({});
   console.log(
-    `Inserted ${result.upsertedCount}, updated ${result.modifiedCount}, total in collection: ${total}`
+    `${collection}: inserted ${result.upsertedCount}, updated ${result.modifiedCount}, total: ${total}`
   );
 }
 
@@ -135,11 +134,16 @@ async function main() {
   const csvPath = args.find((a) => !a.startsWith("--")) ?? "raw_tax_rates.csv";
 
   const docs = await buildDocuments(csvPath);
-  console.log(`${docs.length} valid documents`);
+  console.log(`${docs.length} valid jurisdiction documents`);
+  const rules = JSON.parse(await readFile("data/beverage_rules.json", "utf8"));
+  console.log(`${rules.length} beverage rules (TB-ST-65)`);
+
   if (dryRun) {
     console.log(JSON.stringify(docs.slice(0, 3), null, 2));
   } else {
-    await load(docs);
+    await load(COLLECTION, docs);
+    await load(BEVERAGE_COLLECTION, rules);
+    await ensureIndexes(getDb());
     await getClient().close();
   }
 }

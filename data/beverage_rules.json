@@ -1,0 +1,170 @@
+[
+  {
+    "_id": "fruit-drinks-under-70-percent",
+    "name": "Fruit drinks with less than 70% natural fruit juice",
+    "taxable": true,
+    "conditions": "Whether or not carbonated, if the drink contains less than 70% natural fruit juice.",
+    "keywords": ["fruit drink", "fruit punch", "lemonade", "cranberry juice cocktail", "juice cocktail", "juice drink"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "alcoholic-beverages",
+    "name": "Alcoholic beverages",
+    "taxable": true,
+    "conditions": null,
+    "keywords": ["beer", "wine", "liquor", "liqueur", "spirits", "cocktail", "mixed drink", "hard cider", "hard lemonade", "hard seltzer", "alcohol"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "nonalcoholic-beer-spirits-wine",
+    "name": "Nonalcoholic beer, spirits, and wine (under 0.5% alcohol)",
+    "taxable": true,
+    "conditions": "Containing less than 0.5% alcohol, but not alcohol free.",
+    "keywords": ["nonalcoholic beer", "non-alcoholic beer", "nonalcoholic wine", "near beer"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "bottled-water",
+    "name": "Bottled water (including flavored and vitamin waters)",
+    "taxable": true,
+    "conditions": null,
+    "keywords": ["bottled water", "water", "flavored water", "vitamin water", "mineral water", "spring water"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "carbonated-drinks",
+    "name": "Carbonated drinks (including carbonated 70%-100% natural fruit juice)",
+    "taxable": true,
+    "conditions": "Carbonation makes a drink taxable even if it is 70%-100% natural fruit juice.",
+    "keywords": ["soda", "cola", "pop", "root beer", "ginger ale", "sparkling cider", "sparkling apple cider", "sparkling juice", "seltzer", "sparkling water", "carbonated", "alcohol free beer"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "flavored-drinks",
+    "name": "Flavored drinks (e.g., chocolate or vanilla drinks)",
+    "taxable": true,
+    "conditions": "Not including drinks that qualify as dietary or health supplements.",
+    "keywords": ["flavored drink", "chocolate drink", "vanilla drink", "strawberry drink", "yoo-hoo"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "drink-mixes",
+    "name": "Cocktail mixes and other drink mixes",
+    "taxable": true,
+    "conditions": null,
+    "keywords": ["cocktail mix", "drink mix", "margarita mix", "powdered drink mix", "drink concentrate"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "energy-sports-drinks",
+    "name": "Energy and sports drinks",
+    "taxable": true,
+    "conditions": null,
+    "keywords": ["energy drink", "sports drink", "gatorade", "powerade", "red bull", "monster", "electrolyte drink"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "coffee-tea-served",
+    "name": "Hot or cold coffee or tea sold and served in a cup",
+    "taxable": true,
+    "conditions": "Sold and served in a cup or other container, with or without a lid (i.e., prepared to drink).",
+    "keywords": ["coffee in a cup", "served coffee", "latte", "cappuccino", "espresso", "hot coffee", "hot tea", "iced latte", "barista"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "on-premises-beverages",
+    "name": "Beverages intended to be consumed on the premises",
+    "taxable": true,
+    "conditions": "For example, beverages sold at a snack bar area in a food store.",
+    "keywords": ["on premises", "snack bar", "fountain drink", "for here"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "hot-chocolate",
+    "name": "Hot chocolate",
+    "taxable": true,
+    "conditions": null,
+    "keywords": ["hot chocolate", "hot cocoa"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "dairy-products",
+    "name": "Dairy products",
+    "taxable": false,
+    "conditions": null,
+    "keywords": ["milk", "chocolate milk", "yogurt drink", "kefir", "dairy"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "fruit-juice-70-percent-plus",
+    "name": "70%-100% non-carbonated natural fruit juice",
+    "taxable": false,
+    "conditions": "Non-carbonated only; includes boxes, cartons, jugs, bottles, and frozen concentrate. Carbonated juice is taxable.",
+    "keywords": ["fruit juice", "orange juice", "apple juice", "grape juice", "100% juice", "juice concentrate", "juice box"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "vegetable-juice",
+    "name": "Vegetable juice",
+    "taxable": false,
+    "conditions": "Includes cans, bottles, or cartons.",
+    "keywords": ["vegetable juice", "tomato juice", "carrot juice", "v8"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "unheated-coffee",
+    "name": "Unheated coffee products",
+    "taxable": false,
+    "conditions": "Caffeinated, decaffeinated, beans, grounds, instant, flavored, and specialty coffees sold in bottles or cans. Heated or served-in-a-cup coffee is taxable.",
+    "keywords": ["coffee beans", "ground coffee", "instant coffee", "bottled coffee", "canned coffee", "cold brew bottle", "coffee grounds", "coffee"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "unheated-tea",
+    "name": "Unheated tea and tea products",
+    "taxable": false,
+    "conditions": "Bagged, powdered, loose, herbal, iced, instant, concentrated mixes, and specialty teas sold in bottles or cans. Heated or served-in-a-cup tea is taxable.",
+    "keywords": ["tea bags", "loose tea", "iced tea bottle", "bottled tea", "herbal tea", "instant tea", "green tea", "tea"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "nondairy-creamers",
+    "name": "Liquid or dry nondairy coffee creamers",
+    "taxable": false,
+    "conditions": "Sold in bottles, canisters, or packets.",
+    "keywords": ["coffee creamer", "nondairy creamer", "creamer"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "cocoa-powders-syrups",
+    "name": "Chocolate/cocoa powders and syrups",
+    "taxable": false,
+    "conditions": "Powders sold in boxes, envelopes, or jars; syrups in squeeze bottles or cans. Prepared hot chocolate is taxable.",
+    "keywords": ["cocoa powder", "chocolate powder", "chocolate syrup", "cocoa mix"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "alcohol-free-wine",
+    "name": "Alcohol-free wine (zero percent alcohol)",
+    "taxable": false,
+    "conditions": "Zero percent alcohol only; under 0.5% alcohol is taxable.",
+    "keywords": ["alcohol-free wine", "alcohol free wine", "zero alcohol wine"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "baby-formula",
+    "name": "Baby formula",
+    "taxable": false,
+    "conditions": null,
+    "keywords": ["baby formula", "infant formula", "formula"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  },
+  {
+    "_id": "soy-milk",
+    "name": "Soy milk",
+    "taxable": false,
+    "conditions": "Sold in cans, bottles, or cartons.",
+    "keywords": ["soy milk", "soymilk"],
+    "source": { "document": "TB-ST-65", "url": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm" }
+  }
+]

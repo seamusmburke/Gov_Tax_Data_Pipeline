@@ -1,4 +1,65 @@
-// Front end: fetch jurisdictions from the API and render a filterable table.
+// Front end: product tax lookup + a filterable table of all jurisdictions.
+
+// --- Product lookup (TB-ST-65 rules x Pub 718 rates) ---
+
+const lookupForm = document.getElementById("lookup-form");
+const lookupResult = document.getElementById("lookup-result");
+
+lookupForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const params = new URLSearchParams({
+    product: document.getElementById("product").value.trim(),
+    jurisdiction: document.getElementById("jurisdiction").value.trim(),
+  });
+  const price = document.getElementById("price").value;
+  if (price) params.set("price", price);
+
+  lookupResult.hidden = false;
+  lookupResult.className = "";
+  lookupResult.textContent = "Looking up…";
+  try {
+    const res = await fetch(`api/tax?${params}`);
+    const data = await res.json();
+    if (!res.ok) {
+      lookupResult.className = "error";
+      lookupResult.textContent = data.error ?? res.statusText;
+      return;
+    }
+    renderLookup(data);
+  } catch (err) {
+    lookupResult.className = "error";
+    lookupResult.textContent = `Lookup failed: ${err.message}`;
+  }
+});
+
+function renderLookup(data) {
+  const { product, jurisdiction, applied_rate_percent, price } = data;
+  lookupResult.className = product.taxable ? "taxable" : "exempt";
+
+  const lines = [
+    `<strong>${product.taxable ? "Taxable" : "Exempt"}</strong> — ${product.category} (${product.source})`,
+    `${jurisdiction.name} (${jurisdiction.type}, code ${jurisdiction.code}): applied rate <strong>${applied_rate_percent}%</strong>` +
+      (product.taxable
+        ? ` = ${jurisdiction.rates.state}% state + ${jurisdiction.rates.local}% local` +
+          (jurisdiction.rates.mctd ? ` + ${jurisdiction.rates.mctd}% MCTD` : "")
+        : ""),
+  ];
+  if (product.conditions) lines.push(`<em>Note: ${product.conditions}</em>`);
+  if (price) {
+    lines.push(
+      `$${price.subtotal.toFixed(2)} + $${price.tax.toFixed(2)} tax = <strong>$${price.total.toFixed(2)}</strong>`
+    );
+  }
+  lookupResult.replaceChildren(
+    ...lines.map((html) => {
+      const p = document.createElement("p");
+      p.innerHTML = html;
+      return p;
+    })
+  );
+}
+
+// --- Jurisdiction rates table ---
 
 const tbody = document.querySelector("#rates tbody");
 const status = document.getElementById("status");

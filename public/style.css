@@ -35,6 +35,96 @@ a {
   color: var(--accent);
 }
 
+h2 {
+  font-size: 1.2rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+#lookup {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem 1.25rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+#lookup h2 {
+  margin-top: 0;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0.25rem 0 0.75rem;
+}
+
+#lookup-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+#lookup-form input,
+#lookup-form button {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+#product {
+  flex: 1 1 14rem;
+}
+
+#jurisdiction {
+  flex: 1 1 10rem;
+}
+
+#price {
+  width: 6rem;
+}
+
+#lookup-form label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+#lookup-form button {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  cursor: pointer;
+}
+
+#lookup-result {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+
+#lookup-result p {
+  margin: 0.25rem 0;
+}
+
+#lookup-result.taxable {
+  border-color: #d97706;
+  background: #fffbeb;
+}
+
+#lookup-result.exempt {
+  border-color: #059669;
+  background: #ecfdf5;
+}
+
+#lookup-result.error {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
 #filters {
   display: flex;
   flex-wrap: wrap;

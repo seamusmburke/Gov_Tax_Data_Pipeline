@@ -16,6 +16,25 @@
   </header>
 
   <main>
+    <section id="lookup">
+      <h2>Product tax lookup</h2>
+      <p class="hint">
+        Is a beverage taxable where you are? Rules from
+        <a href="https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/beverages_sold_by_food_stores.htm">Tax Bulletin ST-65</a>.
+      </p>
+      <form id="lookup-form">
+        <input type="text" id="product" placeholder="Product (e.g., sparkling apple cider)" required />
+        <input type="text" id="jurisdiction" placeholder="Jurisdiction (e.g., Albany)" required />
+        <label>
+          Price $
+          <input type="number" id="price" min="0.01" step="0.01" placeholder="4.99" />
+        </label>
+        <button type="submit">Look up</button>
+      </form>
+      <div id="lookup-result" hidden></div>
+    </section>
+
+    <h2>All jurisdiction rates</h2>
     <form id="filters">
       <input type="search" id="search" placeholder="Search jurisdictions (e.g., Albany)" autocomplete="off" />
       <select id="type">

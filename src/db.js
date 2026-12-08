@@ -9,6 +9,7 @@ import { MongoClient } from "mongodb";
 import { pathToFileURL } from "node:url";
 
 export const COLLECTION = "jurisdictions";
+export const BEVERAGE_COLLECTION = "beverage_rules";
 
 let client = null;
 
@@ -34,7 +35,15 @@ export async function ensureIndexes(db = getDb()) {
   await col.createIndex({ type: 1 });
   await col.createIndex({ parent_code: 1 });
   await col.createIndex({ "rates.combined": 1 });
-  await col.createIndex({ name: "text" }); // enables /api/rates/lookup?name=...
+  await col.createIndex({ name: "text" }); // enables jurisdiction lookup by name
+
+  const bev = db.collection(BEVERAGE_COLLECTION);
+  // Product-name matching: weight keyword hits above category-name hits
+  await bev.createIndex(
+    { keywords: "text", name: "text" },
+    { weights: { keywords: 10, name: 3 } }
+  );
+  await bev.createIndex({ taxable: 1 });
 }
 
 // Connection test when run directly (equivalent of `python -m pipeline.db`)
