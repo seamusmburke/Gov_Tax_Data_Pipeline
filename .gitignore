@@ -1,11 +1,14 @@
 # Secrets
 .env
+.env.local
 
-# Node
+# Node.js dependencies
 node_modules/
 
-# Source PDFs (not committed)
-data/raw/*.pdf
+# Python virtual environment & caches (extraction scripts)
+venv/
+__pycache__/
+*.py[cod]
 
 # OS / editor
 .DS_Store

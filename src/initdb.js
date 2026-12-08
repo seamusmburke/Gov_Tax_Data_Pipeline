@@ -6,8 +6,8 @@
  * updates documents in place instead of creating duplicates.
  *
  * Usage:
- *     npm run initdb -- raw_tax_rates.csv --dry-run   # print, no DB
- *     npm run initdb                                  # write to Mongo
+ *     npm run initdb -- --dry-run   # print documents, no DB
+ *     npm run initdb                # write to Mongo
  */
 import { readFile } from "node:fs/promises";
 
@@ -16,17 +16,57 @@ import { parseRate } from "./parseRate.js";
 
 const STATE_RATE = 4.0;
 const MCTD_RATE = 0.375; // 3/8% Metropolitan Commuter Transportation District surcharge
+
+// Pub 718 marks MCTD members with an asterisk, but extracted CSVs may lose
+// the footnote marker — the district is a fixed statutory list, so derive
+// membership from the jurisdiction name as well.
+const MCTD_MEMBERS = new Set([
+  "New York City", "Bronx", "Brooklyn", "Kings (Brooklyn)", "Manhattan",
+  "New York (Manhattan)", "Queens", "Richmond (Staten Island)", "Staten Island",
+  "Dutchess", "Nassau", "Orange", "Putnam", "Rockland", "Suffolk", "Westchester",
+  "Mount Vernon", "New Rochelle", "White Plains", "Yonkers",
+]);
 const SOURCE = {
   document: "Publication 718",
   url: "https://www.tax.ny.gov/pdf/publications/sales/pub718.pdf",
 };
 
-/** Minimal CSV parser — the pipeline's CSV has no quoted or embedded commas. */
+/** Split one CSV line, honoring double-quoted fields with embedded commas. */
+function splitCsvLine(line) {
+  const cells = [];
+  let cur = "";
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (inQuotes) {
+      if (ch === '"') {
+        if (line[i + 1] === '"') {
+          cur += '"';
+          i++;
+        } else {
+          inQuotes = false;
+        }
+      } else {
+        cur += ch;
+      }
+    } else if (ch === '"') {
+      inQuotes = true;
+    } else if (ch === ",") {
+      cells.push(cur);
+      cur = "";
+    } else {
+      cur += ch;
+    }
+  }
+  cells.push(cur);
+  return cells;
+}
+
 function parseCsv(text) {
   const lines = text.trim().split(/\r?\n/);
-  const headers = lines[0].split(",");
+  const headers = splitCsvLine(lines[0]);
   return lines.slice(1).map((line) => {
-    const cells = line.split(",");
+    const cells = splitCsvLine(line);
     return Object.fromEntries(headers.map((h, i) => [h, cells[i] ?? ""]));
   });
 }
@@ -47,9 +87,10 @@ function classify(name) {
 }
 
 function toDocument(row, retrievedAt) {
-  const { name, mctd } = cleanName(row.jurisdiction);
+  const { name, mctd: starred } = cleanName(row.jurisdiction);
   const jtype = classify(name);
   const combined = parseRate(row.tax_rate);
+  const mctd = starred || MCTD_MEMBERS.has(name.replace(/\s*\(city\)$/, ""));
   const mctdRate = mctd ? MCTD_RATE : 0.0;
   const local =
     jtype === "state"
@@ -91,21 +132,31 @@ function validate(doc) {
 export async function buildDocuments(csvPath) {
   const rows = parseCsv(await readFile(csvPath, "utf8"));
   const retrievedAt = new Date().toISOString().replace(/\.\d{3}Z$/, "+00:00");
-  const docs = [];
+  const byCode = new Map();
   const bad = [];
   for (const row of rows) {
     const doc = toDocument(row, retrievedAt);
     const errors = validate(doc);
-    if (errors.length) bad.push([row.jurisdiction, errors]);
-    else docs.push(doc);
+    if (errors.length) {
+      bad.push([row.jurisdiction, errors]);
+      continue;
+    }
+    // Pub 718 lists the NYC boroughs under New York City's code (8081):
+    // repeated codes become searchable aliases of the first row's document.
+    const existing = byCode.get(doc._id);
+    if (existing) {
+      if (doc.name !== existing.name && !existing.aliases.includes(doc.name)) {
+        existing.aliases.push(doc.name);
+      }
+    } else {
+      byCode.set(doc._id, { ...doc, aliases: [] });
+    }
   }
 
-  const ids = new Set(docs.map((d) => d._id));
-  if (ids.size !== docs.length) throw new Error("Duplicate reporting codes in input");
   for (const [name, errors] of bad) {
     console.log(`SKIPPED ${name}: ${errors.join("; ")}`);
   }
-  return docs;
+  return [...byCode.values()];
 }
 
 async function load(collection, docs) {
@@ -131,7 +182,7 @@ async function load(collection, docs) {
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes("--dry-run");
-  const csvPath = args.find((a) => !a.startsWith("--")) ?? "raw_tax_rates.csv";
+  const csvPath = args.find((a) => !a.startsWith("--")) ?? "data/raw_tax_rates.csv";
 
   const docs = await buildDocuments(csvPath);
   console.log(`${docs.length} valid jurisdiction documents`);

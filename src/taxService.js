@@ -55,7 +55,8 @@ export async function findJurisdiction(codeOrName) {
   const matches = await searchJurisdictions(q);
   if (matches.length > 0) return matches[0];
   // Fallback for partial names text search misses (e.g., "Westch")
-  return jurisdictions().findOne({ name: { $regex: `^${q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, $options: "i" } });
+  const prefix = { $regex: `^${q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, $options: "i" };
+  return jurisdictions().findOne({ $or: [{ name: prefix }, { aliases: prefix }] });
 }
 
 /**

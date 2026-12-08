@@ -1,0 +1,86 @@
+jurisdiction,tax_rate,reporting_code
+New York State only,4.0,0021
+Albany,8.0,0181
+Allegany,8.5,0221
+Broome,8.0,0321
+"Cattaraugus – except Olean (city), Salamanca (city)",8.0,0481
+Olean (city),8.0,0441
+Salamanca (city),8.0,0431
+Cayuga – except Auburn (city),8.0,0511
+Auburn (city),8.0,0561
+Chautauqua,8.0,0651
+Chemung,8.0,0711
+Chenango – except Norwich (city),8.0,0861
+Norwich (city),8.0,0831
+Clinton,8.0,0921
+Columbia,8.0,1021
+Cortland,8.0,1131
+Delaware,8.0,1221
+Dutchess,8.125,1311
+Erie,8.75,1451
+Essex,8.0,1521
+Franklin,8.0,1621
+"Fulton – except Gloversville (city), Johnstown (city)",8.0,1791
+Gloversville (city),8.0,1741
+Johnstown (city),8.0,1751
+Genesee,8.0,1811
+Greene,8.0,1911
+Hamilton,8.0,2011
+Herkimer,8.25,2121
+Jefferson,8.0,2221
+Lewis,8.0,2321
+Livingston,8.0,2411
+Madison – except Oneida (city),8.0,2511
+Oneida (city),8.0,2541
+Monroe,8.0,2611
+Montgomery,8.0,2781
+Nassau,8.625,2811
+New York City,8.875,8081
+Niagara,8.0,2911
+"Oneida – except Rome (city), Utica (city)",8.75,3010
+Rome (city),8.75,3015
+Utica (city),8.75,3018
+Onondaga,8.0,3121
+Ontario,7.5,3211
+Orange,8.125,3321
+Orleans,8.0,3481
+Oswego – except Oswego (city),8.0,3501
+Oswego (city),8.0,3561
+Otsego,8.0,3621
+Putnam,8.375,3731
+Rensselaer,8.0,3881
+Rockland,8.375,3921
+St. Lawrence – except Ogdensburg (city),8.0,4091
+Ogdensburg (city),8.0,4012
+Saratoga – except Saratoga Springs (city),7.0,4111
+Saratoga Springs (city),7.0,4131
+Schenectady,8.0,4241
+Schoharie,8.0,4321
+Schuyler,8.0,4411
+Seneca,8.0,4511
+Steuben,8.0,4691
+Suffolk,8.75,4711
+Sullivan,8.0,4821
+Tioga,8.0,4921
+Tompkins – except Ithaca (city),8.0,5081
+Ithaca (city),8.0,5021
+Ulster,8.0,5111
+Warren – except Glens Falls (city),7.0,5281
+Glens Falls (city),7.0,5211
+Washington,7.0,5311
+Wayne,8.0,5421
+"Westchester – except Mount Vernon (city), New Rochelle (city), White Plains (city), Yonkers (city)",8.375,5581
+Mount Vernon (city),8.375,5521
+New Rochelle (city),8.375,6861
+White Plains (city),8.375,6513
+Yonkers (city),8.875,6511
+Wyoming,8.0,5621
+Yates,8.0,5721
+Bronx,8.875,8081
+Brooklyn,8.875,8081
+Kings (Brooklyn),8.875,8081
+Manhattan,8.875,8081
+New York (Manhattan),8.875,8081
+Queens,8.875,8081
+Richmond (Staten Island),8.875,8081
+Staten Island,8.875,8081

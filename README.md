@@ -8,7 +8,7 @@ This two-week team project simulates how information services companies turn pub
 | Stage | Where | What happens |
 | --- | --- | --- |
 | 1. Source | `docs/schema.md` | NY DTF Publication 718 (rates PDF) + Tax Bulletin ST-65 (beverage rules HTML) |
-| 2. Extract | `raw_tax_rates.csv`, `data/beverage_rules.json` | The Pub 718 rate table extracted to CSV; TB-ST-65's taxable/exempt lists transcribed to JSON |
+| 2. Extract | `data/raw_tax_rates.csv`, `data/beverage_rules.json` | The Pub 718 rate table extracted to CSV (`extract_pdf.py`); TB-ST-65's taxable/exempt lists transcribed to JSON |
 | 3. Transform | `src/initdb.js`, `src/parseRate.js`, `docs/schema.md` | Rows cleaned, classified (state/county/city), rates split into state/local/MCTD, validated against the documented JSON schema |
 | 4. Store | `npm run initdb` | Idempotent upserts into MongoDB (`jurisdictions` + `beverage_rules`) with text/filter indexes for sub-500ms queries |
 | 5. Serve | `server.js`, `src/mcp.js` | MCP tool endpoint at `POST /mcp` (Zod-validated tools) + REST API + HTML front end |
@@ -25,8 +25,8 @@ npm run initdb         # load Pub 718 rates + TB-ST-65 rules into MongoDB
 npm run dev            # start http://localhost:3000
 ```
 
-`npm run initdb -- raw_tax_rates.csv --dry-run` prints the documents without
-touching the database.
+`npm run initdb -- --dry-run` prints the documents without touching the
+database.
 
 ### MCP tools (`POST /mcp`)
 

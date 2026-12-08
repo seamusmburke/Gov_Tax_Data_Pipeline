@@ -13,6 +13,7 @@ One document per NY sales tax jurisdiction, extracted from
 | `_id` | string | 4-digit reporting code from Publication 718 (e.g., `"0181"`). Natural key — re-running the loader upserts instead of duplicating. |
 | `name` | string | Cleaned jurisdiction name (`"Albany"`, `"New York City"`). |
 | `type` | string | `"state"`, `"county"`, or `"city"`. |
+| `aliases` | string[] | Other names Pub 718 lists under the same code (the NYC boroughs all map to code `8081`); included in the text index. |
 | `parent_code` | string \| null | Reporting code of the containing county for cities, else `null`. |
 | `mctd` | boolean | Whether the jurisdiction is in the Metropolitan Commuter Transportation District (the `*` footnote in the PDF). |
 | `rates.combined` | number | Total rate as published (state + local + MCTD), in percent. |
@@ -24,7 +25,7 @@ One document per NY sales tax jurisdiction, extracted from
 
 **Validation** (enforced by `src/initdb.js` before any write): `_id` matches
 `^\d{4}$`; `combined` within 4–9%; `local >= 0`; `state + local + mctd ===
-combined`; no duplicate reporting codes.
+combined`; repeated reporting codes collapse into one document with `aliases`.
 
 **Indexes:** `{type: 1}`, `{parent_code: 1}`, `{"rates.combined": 1}`,
 text index on `name`.

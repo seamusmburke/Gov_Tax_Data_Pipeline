@@ -35,7 +35,8 @@ export async function ensureIndexes(db = getDb()) {
   await col.createIndex({ type: 1 });
   await col.createIndex({ parent_code: 1 });
   await col.createIndex({ "rates.combined": 1 });
-  await col.createIndex({ name: "text" }); // enables jurisdiction lookup by name
+  // Jurisdiction lookup by name or alias (e.g. "Brooklyn" -> New York City)
+  await col.createIndex({ name: "text", aliases: "text" });
 
   const bev = db.collection(BEVERAGE_COLLECTION);
   // Product-name matching: weight keyword hits above category-name hits
