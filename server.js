@@ -1,11 +1,3 @@
-/**
- * Express entry point: serves the HTML front end from public/, the REST API
- * under /api, and the MCP tool interface at POST /mcp.
- *
- * Usage:
- *     npm run initdb   # load Pub 718 rates + TB-ST-65 rules into MongoDB
- *     npm run dev      # start with auto-reload
- */
 import "dotenv/config";
 import { NodeStreamableHTTPServerTransport } from "@modelcontextprotocol/node";
 import express from "express";
@@ -20,12 +12,11 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 app.use(express.static("public"));
 
-// REST API (used by the front end)
+// REST API 
 app.use("/api/rates", ratesRouter);
 app.get("/api/tax", lookupTax);
 
-// MCP endpoint — stateless: a fresh server + transport per request, so
-// concurrent clients (MCP Inspector, Claude Desktop) never share state.
+// MCP endpoint 
 app.post("/mcp", async (req, res, next) => {
   try {
     const server = createMcpServer();
@@ -49,7 +40,7 @@ for (const method of ["get", "delete"] ) {
   });
 }
 
-// Central error handler so controllers can just call next(err)
+// Central error handler so controllers can just call next
 app.use((err, req, res, next) => {
   console.error(err);
   if (!res.headersSent) res.status(500).json({ error: "internal server error" });
