@@ -86,7 +86,7 @@ export function createMcpServer() {
           .describe("Jurisdiction name or 4-digit reporting code"),
         price: z
           .number()
-          .positive()
+          .nonnegative()
           .optional()
           .describe("Optional pre-tax price in dollars"),
       }),
