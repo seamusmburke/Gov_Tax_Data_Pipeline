@@ -1,6 +1,7 @@
 import "dotenv/config";
 import { NodeStreamableHTTPServerTransport } from "@modelcontextprotocol/node";
 import express from "express";
+import { getDb } from "./db.js";
 
 import { lookupTax } from "./src/controllers/ratesController.js";
 import { createMcpServer } from "./src/mcp.js";
@@ -45,6 +46,9 @@ app.use((err, req, res, next) => {
   console.error(err);
   if (!res.headersSent) res.status(500).json({ error: "internal server error" });
 });
+console.time("db warmup");
+await getDb().command({ ping: 1 }); // connect now, not on the first request
+console.timeEnd("db warmup");
 
 app.listen(PORT, () => {
   console.log(`Gov Tax API listening on http://localhost:${PORT}`);
